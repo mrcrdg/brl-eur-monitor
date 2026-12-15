@@ -365,3 +365,5 @@ date,indicator,value,unit,series_code
 2026-11-09,selic_target,13.7500,pct_per_year,432
 2026-11-10,selic_target,13.7500,pct_per_year,432
 2026-11-11,selic_target,13.7500,pct_per_year,432
+2026-11-12,ipca_monthly,0.3600,pct_per_month,433
+2026-11-12,selic_target,13.7500,pct_per_year,432
